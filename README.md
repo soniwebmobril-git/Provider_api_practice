@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # provider_api_practice
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Provider_api_practice
+>>>>>>> 9ba7886f730d72d7348646538e9a91485db87a34
